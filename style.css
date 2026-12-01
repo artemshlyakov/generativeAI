@@ -1,7 +1,7 @@
 :root {
   --page-bg: #0b1016; --surface: #131c24; --surface-high: #1b2831; --line: #34454c; --text: #f1f4ed; --muted: #b7c2c3;
   --mint: #a9efcb; --mint-strong: #79d9af; --gold: #e0bd89; --display: Georgia, "Times New Roman", serif;
-  --container: 1240px; --space-section: clamp(64px, 6.5vw, 98px); --radius: 18px;
+  --container: 1240px; --space-section: clamp(48px, 5vw, 76px); --radius: 18px;
   --ease: cubic-bezier(0.22, 1, 0.36, 1); color-scheme: dark; font-family: var(--sans);
 }
 * { box-sizing: border-box; }
@@ -306,7 +306,7 @@ tbody tr:hover { background: #a9efcb0b; }
   .hover-demo p { min-height: auto; }
 }
 @media (max-width: 600px) {
-  :root { --space-section: 58px; }
+  :root { --space-section: 46px; }
   .hero { min-height: min(690px, calc(100svh - 72px)); }
   .hero-copy { padding: 35px 0 88px; }
   .hero-copy h1 { font-size: clamp(3.3rem, 11vw, 5.1rem); }
@@ -468,7 +468,7 @@ summary { min-height: 28px; font-weight: 600; }
 .article-sidebar a { display: block; padding: 11px 0; color: var(--muted); font-size: 0.875rem; border-bottom: 1px solid #ffffff12; }
 .article-sidebar a:hover { color: var(--mint); }
 .technology-article { min-width: 0; max-width: 760px; }
-.technology-article > section { padding: 56px 0; border-top: 1px solid var(--line); }
+.technology-article > section { padding: 44px 0; border-top: 1px solid var(--line); }
 .technology-article > section:first-child { padding-top: 0; border-top: 0; }
 .technology-article > section:last-child { padding-bottom: 0; }
 .technology-article h2 { font-size: clamp(2.15rem, 3.6vw, 3.4rem); letter-spacing: -0.035em; line-height: 1.1; }
@@ -553,7 +553,7 @@ summary { min-height: 28px; font-weight: 600; }
   .tool-directory > div { grid-template-columns: 1fr; gap: 12px; }
   .tool-directory dt span { display: inline; margin-left: 8px; }
   .article-callout { padding: 20px; }
-  .technology-article > section { padding: 42px 0; }
+  .technology-article > section { padding: 34px 0; }
   .exhibit-meta { gap: 7px 16px; }
   .journey-progress { grid-template-columns: 1fr 1fr; }
   .journey-progress a { min-height: 44px; }
